@@ -4,26 +4,44 @@
     "slug": "i18n",
     "version": "1.0.0",
     "orientation": "portrait",
-    "icon": "./assets/icon.png",
+    "icon": "./src/assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
-      "image": "./assets/splash-icon.png",
+      "image": "./src/assets/splash-icon.png",
       "resizeMode": "contain",
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.liubov.i18n",
+      "buildNumber": "1.0.0",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Потрібно для зйомки фото порушень.",
+        "NSPhotoLibraryUsageDescription": "Потрібно для вибору/збереження фото.",
+        "NSLocationWhenInUseUsageDescription": "Потрібно для прив'язки місця порушення."
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "foregroundImage": "./assets/adaptive-icon.png",
+        "foregroundImage": "./src/assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.liubov.i18n"
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./src/assets/favicon.png"
+    },
+    "jsEngine": "jsc",
+    "plugins": [
+      "expo-sqlite",
+      "expo-localization"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "17e5d9ce-4a72-4e21-9767-03fabfa5bff3"
+      }
     }
   }
 }
